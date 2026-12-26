@@ -8,6 +8,8 @@
 
 **Status.** Exploratory Phase 0 closed. This is a research preview, not a peer-reviewed paper, a general model leaderboard or a production qualification. Eight model pairs are complete; a ninth model reached the operational deadline. The planned repeated main campaign has not started. The Hungarian and English editions describe the same experiment; the original task language is Hungarian, not an English rerun.
 
+**Portable reproduction kit.** The [Aurora Community Benchmark](https://github.com/ideakodesoft-ai-lab/aurora-community-benchmark) publishes the original Phase 0 tasks, context packages, synthetic fixtures and evaluation materials, with a reference HTTP client and adaptation guidance. It supports exploratory measurements on other models and hardware; it does not automatically reproduce the original runtime, process supervision or telemetry, and its availability alone does not establish independent reproduction of the complete experiment.
+
 ## 1. Research objective
 
 Aurora asks a practical question: on hardware an individual can actually operate, which local language model is suitable for which task in a hybrid human–AI development system? The aim is not to establish universal intelligence, nor to reproduce a vendor's large-scale benchmark. We want dependable local coordination, controlled use of tools and useful software-engineering results, with explicit boundaries between local state, external specialists and deterministic execution. Reliability and the cost of obtaining a usable answer matter more than decoding speed alone.
